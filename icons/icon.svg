@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- White center backing -->
+  <circle cx="228" cy="284" r="192" fill="#fff"/>
+
+  <!-- 6-segment color wheel (center 228,284; R=192, r=82) -->
+  <g stroke="#000" stroke-width="16" stroke-linejoin="round">
+    <!-- Red (195° to 255°) -->
+    <path fill="#ef4444" d="M 42.54 234.31 A 192 192 0 0 1 178.31 98.54 L 206.78 204.79 A 82 82 0 0 0 148.79 262.78 Z"/>
+    <!-- Orange (255° to 315°) -->
+    <path fill="#f97316" d="M 178.31 98.54 A 192 192 0 0 1 363.76 148.24 L 285.98 226.02 A 82 82 0 0 0 206.78 204.79 Z"/>
+    <!-- Yellow (315° to 15°) -->
+    <path fill="#facc15" d="M 363.76 148.24 A 192 192 0 0 1 413.46 333.69 L 307.21 305.22 A 82 82 0 0 0 285.98 226.02 Z"/>
+    <!-- Green (15° to 75°) -->
+    <path fill="#22c55e" d="M 413.46 333.69 A 192 192 0 0 1 277.69 469.46 L 249.22 363.21 A 82 82 0 0 0 307.21 305.22 Z"/>
+    <!-- Blue (75° to 135°) -->
+    <path fill="#3498db" d="M 277.69 469.46 A 192 192 0 0 1 92.24 419.76 L 170.02 341.98 A 82 82 0 0 0 249.22 363.21 Z"/>
+    <!-- Purple (135° to 195°) -->
+    <path fill="#a855f7" d="M 92.24 419.76 A 192 192 0 0 1 42.54 234.31 L 148.79 262.78 A 82 82 0 0 0 170.02 341.98 Z"/>
+  </g>
+
+  <!-- Crisp outer & inner wheel rings -->
+  <circle cx="228" cy="284" r="192" fill="none" stroke="#000" stroke-width="18"/>
+  <circle cx="228" cy="284" r="82" fill="#fff" stroke="#000" stroke-width="18"/>
+
+  <!-- Eyedropper angled at 45° from top-right toward wheel center -->
+  <g transform="translate(228, 284) rotate(45)">
+    <!-- Glass pipette barrel (white upper) -->
+    <path fill="#fff"
+          d="M -42 -184 L -42 -48 L -14 2 L 0 24 L 14 2 L 42 -48 L 42 -184 Z"/>
+
+    <!-- Picked blue color inside lower pipette -->
+    <path fill="#3498db"
+          d="M -42 -102 L -42 -48 L -14 2 L 0 24 L 14 2 L 42 -48 L 42 -102 Z"/>
+
+    <!-- Glass pipette outline -->
+    <path fill="none" stroke="#000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"
+          d="M -42 -184 L -42 -48 L -14 2 L 0 24 L 14 2 L 42 -48 L 42 -184 Z"/>
+
+    <!-- Rubber squeeze bulb -->
+    <path fill="#1e293b" stroke="#000" stroke-width="18" stroke-linejoin="round"
+          d="M -46 -212 L -46 -284 A 46 46 0 0 1 46 -284 L 46 -212 Z"/>
+    <!-- Bulb highlight -->
+    <rect x="-24" y="-296" width="13" height="54" rx="6.5" fill="#fff" opacity="0.85"/>
+
+    <!-- Finger guard flange -->
+    <rect x="-70" y="-216" width="140" height="36" rx="18" fill="#fff" stroke="#000" stroke-width="18"/>
+  </g>
+</svg>

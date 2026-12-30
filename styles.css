@@ -87,6 +87,18 @@ header {
     align-items: center;
 }
 
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.app-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    flex-shrink: 0;
+}
+
 h1 {
     font-size: 1.75rem;
     font-weight: 700;
